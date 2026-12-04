@@ -19,6 +19,7 @@ else if (en) count <= count + 1;   // increments, wraps 1111 -> 0000
 else count <= count;                // holds present value
 
 ## Design / RTL Program
+````
 module up_counter (
     input  wire       clk,    // clock
     input  wire       rst,    // asynchronous active-high reset
@@ -39,7 +40,7 @@ endmodule
 
 ```
 ## Testbench Program
- 
+````` 
 module tb7;
     reg  clk, rst, en;
     wire [3:0] count;
